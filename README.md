@@ -1,0 +1,26 @@
+# Voynich-Bayes x402 MCP Server
+
+Dual-chain (**Base** + **Solana** USDC) pay-per-call APIs & MCP tools for autonomous AI agents via HTTP 402 (`x402 v2`).
+
+## Endpoints (`https://x402.turkce-ai.com`)
+
+| Endpoint | Price (USDC) | Description |
+| :--- | :--- | :--- |
+| `GET /api/project-audit?domain=...&github=...` | `$0.030` | Composite DNS/SSL + website Markdown + GitHub due diligence |
+| `GET /api/extract?url=...` | `$0.008` | Clean Web-to-Markdown extractor (`<50ms` cached) |
+| `GET /api/pdf?url=...` | `$0.012` | PDF-to-Text extractor (up to 25 pages) |
+| `GET /api/youtube-transcript?url=...` | `$0.012` | YouTube video transcript extractor |
+| `GET /api/github-summary?repo=owner/repo` | `$0.010` | GitHub stars, license, language & README excerpt |
+| `GET /api/domain-intel?domain=...` | `$0.010` | Live DNS (`A`, `MX`, `TXT`, `NS`) & TLS/SSL certificate check |
+| `GET /api/token-deep/{address}` | `$0.015` | Base token security + DexScreener liquidity & 24h volume |
+| `GET /api/token-check/{address}` | `$0.005` | Fast Base token contract & honeypot check |
+| `GET /api/base-tx/{tx_hash}` | `$0.008` | Base mainnet transaction receipt & gas decoder |
+| `GET /api/blob/{slot}` | `$0.005` | 18-day Ethereum EIP-4844 blob archive & KZG digest |
+
+## Discovery & Free Routes
+
+- **MCP SSE:** `https://x402.turkce-ai.com/mcp`
+- **Catalog:** `https://x402.turkce-ai.com/catalog`
+- **LLMs Index:** `https://x402.turkce-ai.com/llms.txt`
+- **x402 Manifest:** `https://x402.turkce-ai.com/.well-known/x402`
+- **Free Sample:** `https://x402.turkce-ai.com/sample`
