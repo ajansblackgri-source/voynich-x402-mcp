@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "voynich-bayes-x402": {
+      "url": "https://x402.turkce-ai.com/mcp",
+      "description": "Dual-chain (Base + Solana) x402 v2 tools: Web-to-Markdown, PDF-to-Text, YouTube Transcript, GitHub Summary, DNS/SSL Intel, Project Audit, and Base Token Security."
+    }
+  }
+}
