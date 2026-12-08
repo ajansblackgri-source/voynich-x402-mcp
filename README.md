@@ -5,6 +5,13 @@
 
 Dual-chain (**Base** + **Solana** USDC) pay-per-call APIs & MCP tools for autonomous AI agents via HTTP 402 (`x402 v2`).
 
+## Quick Start (MCP)
+
+Run via npx: `npx -y voynich-x402-mcp`
+
+- **Free Schema Previews:** `https://x402.turkce-ai.com/preview`
+- **Delivery Proof:** Every `200 OK` API response includes `X-Voynich-Receipt-SHA256` and `X-Voynich-Timestamp` headers.
+
 ## Endpoints (`https://x402.turkce-ai.com`)
 
 | Endpoint | Price (USDC) | Description |
