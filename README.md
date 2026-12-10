@@ -3,6 +3,8 @@
 <a href="https://mcpservers.org/servers/ajansblackgri-source/voynich-x402-mcp"><img src="https://mcpservers.org/badge.svg" alt="Listed on mcpservers.org" /></a>
 <a href="https://agentgrade.com/s/x402.turkce-ai.com"><img src="https://agentgrade.com/api/badge?url=https%3A%2F%2Fx402.turkce-ai.com" alt="AgentGrade" /></a>
 
+<a href="https://mcprush.com/to/voynich-bayes-x402-mcp?ref=badge"><img width="380" height="200" src="https://mcprush.com/badge/voynich-bayes-x402-mcp/card.svg" alt="Voynich-Bayes x402 MCP server" /></a>
+
 Dual-chain (**Base** + **Solana** USDC) pay-per-call APIs & MCP tools for autonomous AI agents via HTTP 402 (`x402 v2`).
 
 ## Quick Start (MCP)
