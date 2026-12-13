@@ -6,13 +6,14 @@
 
 <a href="https://mcprush.com/to/voynich-bayes-x402-mcp?ref=badge"><img width="380" height="200" src="https://mcprush.com/badge/voynich-bayes-x402-mcp/card.svg" alt="Voynich-Bayes x402 MCP server" /></a>
 
-Dual-chain (**Base** + **Solana** USDC) pay-per-call APIs & MCP tools for autonomous AI agents via HTTP 402 (`x402 v2`).
+Dual-chain (**Base** + **Solana** USDC) pay-per-call APIs & MCP tools (`13 modules`) for autonomous AI agents via HTTP 402 (`x402 v2`).
 
 ## Quick Connect (Claude, Cursor & n8n)
 
 - **Remote MCP (Streamable HTTP / SSE):** `https://x402.turkce-ai.com/mcp` (`https://x402.turkce-ai.com/mcp/sse`)
-- **NPX Bridge:** `npx -y voynich-x402-mcp`
+- **NPX Bridge (`v2.0.0`):** `npx -y voynich-x402-mcp` (supports optional `VOYNICH_EVM_PRIVATE_KEY` for automatic Base USDC EIP-3009 signing when `viem` is installed)
 - **Free Schema Previews:** `https://x402.turkce-ai.com/preview`
+- **Free Hourly Live Taste:** `GET https://x402.turkce-ai.com/sample?endpoint=token-check&input=0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913` (`1 free live call/hour/IP`)
 - **Delivery Proof:** Every `200 OK` API response includes `X-Voynich-Receipt-SHA256` and `X-Voynich-Timestamp` headers.
 
 ### Claude Desktop / Cursor (`npx`)
@@ -43,14 +44,17 @@ Dual-chain (**Base** + **Solana** USDC) pay-per-call APIs & MCP tools for autono
 | Endpoint | Price (USDC) | Description |
 | :--- | :--- | :--- |
 | `GET /api/project-audit?domain=...&github=...` | `$0.030` | Composite DNS/SSL + website Markdown + GitHub due diligence |
-| `GET /api/extract?url=...` | `$0.008` | Clean Web-to-Markdown extractor (`<50ms` cached) |
+| `GET /api/bundle/token-audit?address=...&data=...` | `$0.025` | Composite Base token deep audit + optional calldata safety verdict |
+| `GET /api/token-deep/{address}` | `$0.015` | Base token security + DexScreener liquidity & 24h volume |
 | `GET /api/pdf?url=...` | `$0.012` | PDF-to-Text extractor (up to 25 pages) |
 | `GET /api/youtube-transcript?url=...` | `$0.012` | YouTube video transcript extractor |
+| `GET /api/x402-health?url=...` | `$0.010` | Live x402 endpoint preflight, latency & 402 challenge verifier |
 | `GET /api/github-summary?repo=owner/repo` | `$0.010` | GitHub stars, license, language & README excerpt |
 | `GET /api/domain-intel?domain=...` | `$0.010` | Live DNS (`A`, `MX`, `TXT`, `NS`) & TLS/SSL certificate check |
-| `GET /api/token-deep/{address}` | `$0.015` | Base token security + DexScreener liquidity & 24h volume |
-| `GET /api/token-check/{address}` | `$0.005` | Fast Base token contract & honeypot check |
+| `GET /api/calldata-check?data=...` | `$0.008` | EVM calldata & unlimited approval risk decoder (`SAFE/WARN/HIGH_RISK`) |
 | `GET /api/base-tx/{tx_hash}` | `$0.008` | Base mainnet transaction receipt & gas decoder |
+| `GET /api/extract?url=...` | `$0.008` | Clean Web-to-Markdown extractor (`<50ms` cached) |
+| `GET /api/token-check/{address}` | `$0.005` | Fast Base token contract & honeypot check |
 | `GET /api/blob/{slot}` | `$0.005` | 18-day Ethereum EIP-4844 blob archive & KZG digest |
 
 ## Payment Rails (`x402 v2`)
