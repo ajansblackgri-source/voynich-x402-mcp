@@ -31,7 +31,7 @@ Dual-chain (**Base** + **Solana** USDC) pay-per-call APIs & MCP tools (`13 modul
 ### Cursor Direct URL
 ```json
 {
-  "url": "[https://x402.turkce-ai.com/mcp](https://x402.turkce-ai.com/mcp)"
+  "url": "https://x402.turkce-ai.com/mcp"
 }
 ```
 
