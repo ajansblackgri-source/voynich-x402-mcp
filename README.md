@@ -2,17 +2,41 @@
 
 <a href="https://mcpservers.org/servers/ajansblackgri-source/voynich-x402-mcp"><img src="https://mcpservers.org/badge.svg" alt="Listed on mcpservers.org" /></a>
 <a href="https://agentgrade.com/s/x402.turkce-ai.com"><img src="https://agentgrade.com/api/badge?url=https%3A%2F%2Fx402.turkce-ai.com" alt="AgentGrade" /></a>
+<a href="https://glama.ai/mcp/connectors/com.turkce-ai.x402/voynich-bayes-x402-mcp"><img src="https://glama.ai/mcp/connectors/com.turkce-ai.x402/voynich-bayes-x402-mcp/badge" alt="Voynich-Bayes x402 MCP server" /></a>
 
 <a href="https://mcprush.com/to/voynich-bayes-x402-mcp?ref=badge"><img width="380" height="200" src="https://mcprush.com/badge/voynich-bayes-x402-mcp/card.svg" alt="Voynich-Bayes x402 MCP server" /></a>
 
 Dual-chain (**Base** + **Solana** USDC) pay-per-call APIs & MCP tools for autonomous AI agents via HTTP 402 (`x402 v2`).
 
-## Quick Start (MCP)
+## Quick Connect (Claude, Cursor & n8n)
 
-Run via npx: `npx -y voynich-x402-mcp`
-
+- **Remote MCP (Streamable HTTP / SSE):** `https://x402.turkce-ai.com/mcp` (`https://x402.turkce-ai.com/mcp/sse`)
+- **NPX Bridge:** `npx -y voynich-x402-mcp`
 - **Free Schema Previews:** `https://x402.turkce-ai.com/preview`
 - **Delivery Proof:** Every `200 OK` API response includes `X-Voynich-Receipt-SHA256` and `X-Voynich-Timestamp` headers.
+
+### Claude Desktop / Cursor (`npx`)
+```json
+{
+  "mcpServers": {
+    "voynich-bayes-x402": {
+      "command": "npx",
+      "args": ["-y", "voynich-x402-mcp"]
+    }
+  }
+}
+```
+
+### Cursor Direct URL
+```json
+{
+  "url": "[https://x402.turkce-ai.com/mcp](https://x402.turkce-ai.com/mcp)"
+}
+```
+
+### n8n HTTP Request / MCP Client
+- **Transport:** Streamable HTTP (`https://x402.turkce-ai.com/mcp`)
+- **Free Discovery & Sample:** `GET https://x402.turkce-ai.com/catalog` | `GET https://x402.turkce-ai.com/sample`
 
 ## Endpoints (`https://x402.turkce-ai.com`)
 
@@ -29,10 +53,16 @@ Run via npx: `npx -y voynich-x402-mcp`
 | `GET /api/base-tx/{tx_hash}` | `$0.008` | Base mainnet transaction receipt & gas decoder |
 | `GET /api/blob/{slot}` | `$0.005` | 18-day Ethereum EIP-4844 blob archive & KZG digest |
 
+## Payment Rails (`x402 v2`)
+
+- **Base USDC (`eip155:8453`):** `0xBCF04F2d8dCfed81dB073AB5EbBfee7c4d7acede`
+- **Solana USDC (`solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp`):** `6SZPRFCuSLLWJQNJpekKe8ocboZVzaXhSJb9n6Gtshjs`
+
 ## Discovery & Free Routes
 
-- **MCP SSE:** `https://x402.turkce-ai.com/mcp`
+- **MCP Endpoint:** `https://x402.turkce-ai.com/mcp`
 - **Catalog:** `https://x402.turkce-ai.com/catalog`
+- **OpenAPI Spec:** `https://x402.turkce-ai.com/openapi.json`
 - **LLMs Index:** `https://x402.turkce-ai.com/llms.txt`
 - **x402 Manifest:** `https://x402.turkce-ai.com/.well-known/x402`
 - **Free Sample:** `https://x402.turkce-ai.com/sample`
