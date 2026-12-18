@@ -1,11 +1,11 @@
 # Voynich-Bayes x402 MCP Server
 
-<a href="[https://mcpservers.org/servers/ajansblackgri-source/voynich-x402-mcp](https://mcpservers.org/servers/ajansblackgri-source/voynich-x402-mcp)"><img src="[https://mcpservers.org/badge.svg](https://mcpservers.org/badge.svg)" alt="Listed on mcpservers.org" /></a>
-<a href="[https://agentgrade.com/s/x402.turkce-ai.com](https://agentgrade.com/s/x402.turkce-ai.com)"><img src="[https://agentgrade.com/api/badge?url=https%3A%2F%2Fx402.turkce-ai.com](https://agentgrade.com/api/badge?url=https%3A%2F%2Fx402.turkce-ai.com)" alt="AgentGrade" /></a>
-<a href="[https://glama.ai/mcp/connectors/com.turkce-ai.x402/voynich-bayes-x402-mcp](https://glama.ai/mcp/connectors/com.turkce-ai.x402/voynich-bayes-x402-mcp)"><img src="[https://glama.ai/mcp/connectors/com.turkce-ai.x402/voynich-bayes-x402-mcp/badge](https://glama.ai/mcp/connectors/com.turkce-ai.x402/voynich-bayes-x402-mcp/badge)" alt="Voynich-Bayes x402 MCP server" /></a>
-<a href="[https://x402-list.com/services/voynich-bayes-x402-api](https://x402-list.com/services/voynich-bayes-x402-api)">Listed on x402-list.com</a>
+<a href="https://mcpservers.org/servers/ajansblackgri-source/voynich-x402-mcp"><img src="https://mcpservers.org/badge.svg" alt="Listed on mcpservers.org" /></a>
+<a href="https://agentgrade.com/s/x402.turkce-ai.com"><img src="https://agentgrade.com/api/badge?url=https%3A%2F%2Fx402.turkce-ai.com" alt="AgentGrade" /></a>
+<a href="https://glama.ai/mcp/connectors/com.turkce-ai.x402/voynich-bayes-x402-mcp"><img src="https://glama.ai/mcp/connectors/com.turkce-ai.x402/voynich-bayes-x402-mcp/badge" alt="Voynich-Bayes x402 MCP server" /></a>
+<a href="https://x402-list.com/services/voynich-bayes-x402-api">Listed on x402-list.com</a>
 
-<a href="[https://mcprush.com/to/voynich-bayes-x402-mcp?ref=badge](https://mcprush.com/to/voynich-bayes-x402-mcp?ref=badge)"><img width="380" height="200" src="[https://mcprush.com/badge/voynich-bayes-x402-mcp/card.svg](https://mcprush.com/badge/voynich-bayes-x402-mcp/card.svg)" alt="Voynich-Bayes x402 MCP server" /></a>
+<a href="https://mcprush.com/to/voynich-bayes-x402-mcp?ref=badge"><img width="380" height="200" src="https://mcprush.com/badge/voynich-bayes-x402-mcp/card.svg" alt="Voynich-Bayes x402 MCP server" /></a>
 
 Dual-chain (**Base** + **Solana** USDC) pay-per-call APIs & MCP tools (`16 modules`) for autonomous AI agents via HTTP 402 (`x402 v2`).
 
@@ -13,14 +13,14 @@ Dual-chain (**Base** + **Solana** USDC) pay-per-call APIs & MCP tools (`16 modul
 
 Single call combining contract security, DexScreener liquidity/24h volume, optional EVM calldata check, `risk_score` (`0–100`), plain-language `summary_text`, and shareable `card_markdown`:
 
-`GET [https://x402.turkce-ai.com/api/bundle/token-audit?address=0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913](https://x402.turkce-ai.com/api/bundle/token-audit?address=0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913)`
+`GET https://x402.turkce-ai.com/api/bundle/token-audit?address=0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913`
 
 ## Quick Connect (Claude, Cursor & n8n)
 
-- **Remote MCP (Streamable HTTP / SSE):** `[https://x402.turkce-ai.com/mcp](https://x402.turkce-ai.com/mcp)` (`[https://x402.turkce-ai.com/mcp/sse](https://x402.turkce-ai.com/mcp/sse)`)
+- **Remote MCP (Streamable HTTP / SSE):** `https://x402.turkce-ai.com/mcp` (`https://x402.turkce-ai.com/mcp/sse`)
 - **NPX Bridge (`v2.0.0`):** `npx -y voynich-x402-mcp` (supports optional `VOYNICH_EVM_PRIVATE_KEY` for automatic Base USDC EIP-3009 signing when `viem` is installed)
-- **Free Schema Previews:** `[https://x402.turkce-ai.com/preview](https://x402.turkce-ai.com/preview)`
-- **Free Hourly Live Taste:** `GET [https://x402.turkce-ai.com/sample?endpoint=token-audit&input=0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913](https://x402.turkce-ai.com/sample?endpoint=token-audit&input=0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913)` (`1 free live call/hour/IP`)
+- **Free Schema Previews:** `https://x402.turkce-ai.com/preview`
+- **Free Hourly Live Taste:** `GET https://x402.turkce-ai.com/sample?endpoint=token-audit&input=0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913` (`1 free live call/hour/IP`)
 - **Delivery Proof:** Every `200 OK` API response includes `X-Voynich-Receipt-SHA256` and `X-Voynich-Timestamp` headers.
 
 ### Claude Desktop / Cursor (`npx`)
@@ -38,15 +38,15 @@ Single call combining contract security, DexScreener liquidity/24h volume, optio
 ### Cursor Direct URL
 ```json
 {
-  "url": "https://x402.turkce-ai.com/mcp"
+  "url": "[https://x402.turkce-ai.com/mcp](https://x402.turkce-ai.com/mcp)"
 }
 ```
 
 ### n8n HTTP Request / MCP Client
-- **Transport:** Streamable HTTP (`[https://x402.turkce-ai.com/mcp](https://x402.turkce-ai.com/mcp)`)
-- **Free Discovery & Sample:** `GET [https://x402.turkce-ai.com/catalog](https://x402.turkce-ai.com/catalog)` | `GET [https://x402.turkce-ai.com/sample](https://x402.turkce-ai.com/sample)`
+- **Transport:** Streamable HTTP (`https://x402.turkce-ai.com/mcp`)
+- **Free Discovery & Sample:** `GET https://x402.turkce-ai.com/catalog` | `GET https://x402.turkce-ai.com/sample`
 
-## Endpoints (`[https://x402.turkce-ai.com](https://x402.turkce-ai.com)`)
+## Endpoints (`https://x402.turkce-ai.com`)
 
 | Endpoint | Price (USDC) | Description |
 | :--- | :--- | :--- |
@@ -74,10 +74,10 @@ Single call combining contract security, DexScreener liquidity/24h volume, optio
 
 ## Discovery & Free Routes
 
-- **MCP Endpoint:** `[https://x402.turkce-ai.com/mcp](https://x402.turkce-ai.com/mcp)`
-- **Catalog:** `[https://x402.turkce-ai.com/catalog](https://x402.turkce-ai.com/catalog)`
-- **OpenAPI Spec:** `[https://x402.turkce-ai.com/openapi.json](https://x402.turkce-ai.com/openapi.json)`
-- **LLMs Index:** `[https://x402.turkce-ai.com/llms.txt](https://x402.turkce-ai.com/llms.txt)`
-- **x402 Manifest:** `[https://x402.turkce-ai.com/.well-known/x402.json](https://x402.turkce-ai.com/.well-known/x402.json)`
-- **Agora402 Manifest:** `[https://x402.turkce-ai.com/.well-known/agora402.json](https://x402.turkce-ai.com/.well-known/agora402.json)`
-- **Free Sample:** `[https://x402.turkce-ai.com/sample](https://x402.turkce-ai.com/sample)`
+- **MCP Endpoint:** `https://x402.turkce-ai.com/mcp`
+- **Catalog:** `https://x402.turkce-ai.com/catalog`
+- **OpenAPI Spec:** `https://x402.turkce-ai.com/openapi.json`
+- **LLMs Index:** `https://x402.turkce-ai.com/llms.txt`
+- **x402 Manifest:** `https://x402.turkce-ai.com/.well-known/x402.json`
+- **Agora402 Manifest:** `https://x402.turkce-ai.com/.well-known/agora402.json`
+- **Free Sample:** `https://x402.turkce-ai.com/sample`
