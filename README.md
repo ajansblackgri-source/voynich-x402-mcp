@@ -1,6 +1,6 @@
 Voynich-Bayes x402 MCP Server
 
-<a href="https://mcpservers.org/servers/ajansblackgri-source/voynich-x402-mcp"><img src="https://mcpservers.org/badge.svg" alt="Listed on mcpservers.org" /></a> <a href="https://agentgrade.com/s/x402.turkce-ai.com"><img src="https://agentgrade.com/api/badge?url=https%3A%2F%2Fx402.turkce-ai.com" alt="AgentGrade" /></a> <a href="https://glama.ai/mcp/connectors/com.turkce-ai.x402/voynich-bayes-x402-mcp"><img src="https://glama.ai/mcp/connectors/com.turkce-ai.x402/voynich-bayes-x402-mcp/badge" alt="Voynich-Bayes x402 MCP server" /></a> <a href="https://x402-list.com/services/voynich-bayes-x402-api">Listed on x402-list.com</a>
+<a href="https://mcpservers.org/servers/ajansblackgri-source/voynich-x402-mcp"><img src="https://mcpservers.org/badge.svg" alt="Listed on mcpservers.org" /></a> <a href="https://agentgrade.com/s/x402.turkce-ai.com"><img src="https://agentgrade.com/api/badge?url=https%3A%2F%2Fx402.turkce-ai.com" alt="AgentGrade" /></a> <a href="https://glama.ai/mcp/connectors/com.turkce-ai.x402/voynich-bayes-x402-mcp"><img src="https://img.shields.io/badge/Glama-A%20(3.8%2F5)-0ea5e9" alt="Glama A" /></a> <a href="https://x402-list.com/services/voynich-bayes-x402-api"><img src="https://img.shields.io/badge/x402--list-86%2F100%20Solid-10b981" alt="x402-list 86/100" /></a>
 
 <a href="https://mcprush.com/to/voynich-bayes-x402-mcp?ref=badge"><img width="380" height="200" src="https://mcprush.com/badge/voynich-bayes-x402-mcp/card.svg" alt="Voynich-Bayes x402 MCP server" /></a>
 
